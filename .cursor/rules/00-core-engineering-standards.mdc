@@ -1,0 +1,14 @@
+---
+description: Core engineering bar for the whole repo
+alwaysApply: true
+---
+
+# Core Engineering Standards
+
+- Build for long-term maintainability, not fast patchwork.
+- Favor explicit, typed, easily reviewable code over clever abstractions.
+- Never create parallel systems for auth, routing, data access, or styling.
+- Split code by domain before files become hard to reason about.
+- Treat security, accessibility, and performance as baseline requirements.
+- When changing behavior, require tests or an explicit user-approved exception.
+- Read `AGENTS.md` before making architectural decisions.

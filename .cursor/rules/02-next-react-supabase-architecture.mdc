@@ -1,0 +1,15 @@
+---
+description: Next.js, React, and Supabase architecture defaults
+alwaysApply: true
+---
+
+# Next React Supabase Architecture
+
+- Use Next.js App Router and Server Components by default.
+- Only add `use client` when interaction or browser APIs require it.
+- Apply `next-best-practices` to all Next.js work.
+- Apply `vercel-react-best-practices` to React/Next component work and performance-sensitive changes.
+- Apply `vercel-composition-patterns` when building reusable components or shared UI APIs.
+- Keep route segments thin; move logic into typed modules under `src/`.
+- Use SSR-safe Supabase auth patterns and one consistent auth flow.
+- Use migrations as schema history and apply `supabase-postgres-best-practices` for SQL, RLS, and indexing decisions.

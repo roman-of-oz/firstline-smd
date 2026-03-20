@@ -1,0 +1,16 @@
+---
+description: Mandatory skill invocation rules
+alwaysApply: true
+---
+
+# Skill Enforcement
+
+- If a relevant skill exists, invoke it before acting.
+- Use `find-skills` when searching for installable capabilities or workflows.
+- Use `documentation-lookup` when working with framework or library APIs.
+- Use `brainstorming` for creative design, architecture, or ambiguous work.
+- Use `writing-plans` for multi-step implementation plans.
+- Use `test-driven-development` for feature, bugfix, and refactor work unless the task is generated code or config-only.
+- Use `systematic-debugging` when diagnosing failures or unexpected behavior.
+- Use `verification-before-completion` before claiming work is complete or correct.
+- Use `create-rule` when editing `AGENTS.md` or `.cursor/rules/`.

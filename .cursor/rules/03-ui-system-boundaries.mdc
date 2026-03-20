@@ -1,0 +1,14 @@
+---
+description: UI boundaries between marketing and dashboard surfaces
+alwaysApply: true
+---
+
+# UI System Boundaries
+
+- The landing and marketing pages must be custom, handcrafted UI.
+- Do not assemble marketing pages from stock shadcn-style sections.
+- Use `frontend-design` before creating or heavily redesigning marketing UI.
+- Use `web-design-guidelines` when reviewing UI quality, accessibility, or UX.
+- Internal dashboard and app surfaces may use shadcn/ui primitives.
+- In the app, shadcn is a primitive layer, not the final product design language.
+- Preserve the legacy landing page's copy direction and section structure unless the user explicitly changes them.

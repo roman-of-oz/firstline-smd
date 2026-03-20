@@ -1,0 +1,12 @@
+---
+description: Required verification and delivery gates
+alwaysApply: true
+---
+
+# Quality Gates
+
+- Do not claim success without fresh verification evidence.
+- Run the most relevant checks for the change, usually `npm run lint`, `npm run build`, and targeted tests.
+- If a test should exist and does not, add it before production code unless the task is config-only or generated scaffolding.
+- State exactly what was verified and what remains unverified.
+- Prefer small, reviewable changes with clear reasoning over broad refactors.
